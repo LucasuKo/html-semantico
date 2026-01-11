@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto HTML | CSS</title>
+  <link rel="shortcut icon" href="/imagens/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Projeto HTML | CSS</h1>
+  <h2>Desenvolvido por Lucas Barboza</h2>
+  <p>Projeto que tem como objetivo utilizar conhecimentos adquiridos através de uma trilha de estudo.</p>
+  <img src="/imagens/perfil.png" alt="Foto de perfil de Lucas Barboza">
+  <h2>Redes Sociais</h2>
+  <ul>
+    <li><img src="/imagens/linkedin.png" alt="Logo do linkedin"><a href="https://www.linkedin.com/in/lucas-barboza-40591933b/">Linkedin</a></li>
+    <li><img src="/imagens/github.png" alt="Logo do github"><a href="https://github.com/LucasuKo">GitHub</a></li>
+    <li><img src="/imagens/instagram.png" alt="Logo do instagram"><a href="https://www.instagram.com/licas_alves/">Instagram</a></li>
+  </ul>
+  <label for="nome">Nome:</label>
+  <input type="text" id="nome" name="nome" required minlength="3" placeholder="Digite seu nome">
+
+  <label for="mensagem">Mensagem:</label>
+  <textarea id="mensagem" name="mensagem" required minlength="10" rows="4" placeholder="Digite sua mensagem"></textarea>
+
+  <label for="idade">Idade:</label>
+  <input type="number" id="idade" name="idade" required min="18" max="120" placeholder="Apenas números">
+
+  <label for="genero">Gênero:</label>
+  <select id="genero" name="genero" required>
+    <option value="">Selecione</option>
+    <option value="masculino">Masculino</option>
+    <option value="feminino">Feminino</option>
+    <option value="outro">Outro</option>
+  </select>
+
+  <label>
+    <input type="checkbox" required>
+    Aceito os termos e condições
+  </label>
+
+  <button type="submit">Cadastrar</button>
+  </form>
+</body>
+
+</html>
